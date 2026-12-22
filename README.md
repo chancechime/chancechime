@@ -64,6 +64,15 @@ Once a month a GitHub Action checks Home Depot's sitemap, Overture Maps, and Ope
 
 ---
 
+### 🎨 [Dev Portfolio](https://chancechime.dev)
+<sub>Live · 2026</sub>
+
+My portfolio site: playful, photo-forward, and rebuilt with Astro. The grid-paper backgrounds are left over from the original engineering-paper design.
+
+**Stack:** Astro, TypeScript, GSAP, MDX, CSS
+
+---
+
 ## 💼 Experience
 
 - **Sales Associate, Tool Rental**, The Home Depot (Mar 2025 to Sep 2026): held a 75% Damage Protection attach rate after rewriting how coverage was explained up front.
@@ -114,6 +123,7 @@ Prototyping a PS5 media remote for Mac and iPhone. Built solo in SwiftUI with a 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
 | [**Effort**](https://chancechime.dev/projects/effort) | iOS screen-time app that makes you earn your apps. Archived 2026. | Swift, SwiftUI, Screen Time API, Vision |
+| [**Titan App**](https://chancechime.dev/projects/titan-app) | Prototype of dedicated mobile apps for Titan. Archived 2026 after I left The Home Depot and couldn't easily test against the real schedule tool. | iOS, Android |
 | [**OrionDB**](https://github.com/chancechime/OrionDB) | Secure desktop store application with inventory and user management features. | Python, PyQt5, PostgreSQL |
 | [**FPP + Proteus Compiler**](https://github.com/AlbertoSantana0/ProteusFPP) | Scala-based compiler work integrating Proteus and F Prime Prime in a NASA JPL research context. | Scala 3, Compiler Design |
 | [**TransModus**](https://github.com/TheRealEngineers/TransModus) | Transportation management platform for organizing logistics workflows. | Spring Boot, MySQL |
