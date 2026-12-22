@@ -18,7 +18,7 @@
 
 ## 📌 Now
 
-- **Nov 2026:** Finished my **M.S. in Software Engineering** at WGU (Domain-Driven Design).
+- **Dec 2026:** Finished my **M.S. in Software Engineering** at WGU (Domain-Driven Design).
 - **Oct 2026:** Shipped **Titan v1.6.1**, the final major release. New design, a guided setup tour, schedule change alerts, store search, and Firefox support.
 - **Ongoing:** [Titan Data](https://github.com/chancechime/Titan-Data) keeps itself current with a monthly GitHub Action that finds new stores on its own.
 - **Next:** Looking for **product engineering, APM, and product ops roles**. Onsite, hybrid, or remote.
