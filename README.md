@@ -1,8 +1,14 @@
 <div align="center">
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="assets/banner-mobile-still-light.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-still-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still-light.svg">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
+  <source media="(max-width: 700px)" srcset="assets/banner-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Hi there, I'm Chance Chime. I fix problems where they start. Product-minded engineer: I build the tool, ship it, and support the people using it.">
+  <img src="assets/banner-light.svg" width="100%" alt="Hi there, I'm Chance Chime. I fix problems where they start. Product-minded engineer: I build the tool, ship it, and support the people using it. How I work: reproduce, find the root, ship the fix, support it.">
 </picture>
 
 <img src="assets/ticker.svg" width="100%" alt="Fixing things at the root. Product engineering. Product support. APM and product ops. Builds the tool when there isn't one. Onsite, hybrid, remote. M.S. in Software Engineering.">
