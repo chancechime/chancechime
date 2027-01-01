@@ -92,6 +92,17 @@ My portfolio site: playful, photo-forward, and rebuilt with Astro. The grid-pape
 
 ## 🧪 Building
 
+### 📝 [Tachion](https://github.com/chancechime/Tachion)
+<sub>In progress · [Project page](https://chancechime.dev/projects/tachion)</sub>
+
+A browser extension that logs job applications to Notion. Open a posting, click the icon, check the form, and press Save.
+
+It reads the company, role, city, pay, and notes from the page, matches them to the columns in the tracker you already have, and warns you if you've already logged that posting. Nothing saves until you press Save unless you choose otherwise, and there are no analytics.
+
+**Stack:** TypeScript, React, WXT, Notion API, Claude API, Vitest, Playwright
+
+---
+
 ### 📍 [Spotly](https://chancechime.dev/projects/spotly)
 <sub>In progress · [Follow on Instagram](https://instagram.com/spotlyhq)</sub>
 
