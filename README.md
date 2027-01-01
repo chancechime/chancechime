@@ -33,6 +33,8 @@ I sit somewhere between **builder, product thinker, and "wait, why does this wor
 
 I own my projects end to end: scoping, building, QA, store review, and answering the support emails. I handle every Titan support request myself and use those reports to fix things at the root. I build with TypeScript, React, Python, Java, Swift, and whatever else the idea bullies me into learning at 2 a.m.
 
+I design with Claude for quick work, and bring in Figma for bigger and personal projects.
+
 ---
 
 ## 🚀 Shipped
